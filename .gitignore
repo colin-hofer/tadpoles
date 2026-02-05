@@ -1,0 +1,12 @@
+__pycache__
+poetry.lock
+*.pyc
+test.py
+test_data.py
+.venv
+dev
+tadpoles_backup
+DS_Store
+data.json
+uv.lock
+sample.py
